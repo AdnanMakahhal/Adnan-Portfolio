@@ -13,6 +13,7 @@ const tagIcons = {
   "Next.js": "nextjs",
   "Node.js": "nodejs",
   "Tailwind CSS": "tailwind",
+  TypeScript: "ts",
   Supabase: "supabase",
   Redux: "redux",
   HTML: "html",
@@ -190,6 +191,5 @@ export default function ProjectsSection() {
     </section>
   );
 }
-
 
 
