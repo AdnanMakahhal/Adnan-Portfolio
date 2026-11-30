@@ -54,7 +54,10 @@ export default function CertificatesSection() {
       start: swiper.isBeginning,
       end: swiper.isEnd,
       index: swiper.activeIndex,
-      visible: Math.max(1, Math.floor(Number(swiper.params.slidesPerView) || 1)),
+      visible: Math.max(
+        1,
+        Math.floor(Number(swiper.params.slidesPerView) || 1),
+      ),
     });
 
   return (
@@ -64,7 +67,10 @@ export default function CertificatesSection() {
           <SectionHeader title="Certificates" />
           <div className="project-header-controls certificate-header-controls">
             <SliderCounter
-              current={Math.min(position.index + position.visible, certificates.length)}
+              current={Math.min(
+                position.index + position.visible,
+                certificates.length,
+              )}
               total={certificates.length}
               label="Certificates"
             />

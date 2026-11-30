@@ -29,8 +29,14 @@ export default function CertificatesPage() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {certificates.map((cert) => (
-            <div key={cert.title} className="bg-card border border-border rounded-xl overflow-hidden shadow-sm">
-              <div className="relative w-full bg-background" style={{ paddingBottom: "70%" }}>
+            <div
+              key={cert.title}
+              className="bg-card border border-border rounded-xl overflow-hidden shadow-sm"
+            >
+              <div
+                className="relative w-full bg-background"
+                style={{ paddingBottom: "70%" }}
+              >
                 <iframe
                   src={`${cert.file}#toolbar=0&navpanes=0&scrollbar=0&view=Fit`}
                   title={cert.title}

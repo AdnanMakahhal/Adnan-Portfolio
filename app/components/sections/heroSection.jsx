@@ -32,8 +32,8 @@ export default function HeroSection() {
       <div className="reference-intro">
         <h2>UI/UX Designer &amp; Full-Stack Developer</h2>
         <p>
-          I bring thoughtful design and clean code together to build websites that
-          look great and feel effortless to use.
+          I bring thoughtful design and clean code together to build websites
+          that look great and feel effortless to use.
         </p>
         <div className="hero-actions">
           <button

@@ -21,10 +21,7 @@ const education = [
 
 export default function AboutSection() {
   return (
-    <section
-      id="about"
-      className="viewport-section bg-background"
-    >
+    <section id="about" className="viewport-section bg-background">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-6">
         <SectionHeader title="About Me" />
 
@@ -124,4 +121,3 @@ export default function AboutSection() {
     </section>
   );
 }
-

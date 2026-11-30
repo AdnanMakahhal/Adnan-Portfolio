@@ -33,7 +33,10 @@ function MarqueeRow({ skills, reverse = false }) {
             className="flex items-center gap-3 px-5 py-3 bg-card border border-border rounded-xl flex-shrink-0 select-none hover:border-primary/30 hover:shadow-primary/8 transition-colors duration-200"
           >
             <Image
-              src={skill.iconSrc || `https://skillicons.dev/icons?i=${skill.icon}&theme=light`}
+              src={
+                skill.iconSrc ||
+                `https://skillicons.dev/icons?i=${skill.icon}&theme=light`
+              }
               alt={skill.name}
               width={36}
               height={36}
@@ -54,10 +57,7 @@ function MarqueeRow({ skills, reverse = false }) {
 
 export default function SkillsSection() {
   return (
-    <section
-      id="skills"
-      className="viewport-section section-alt"
-    >
+    <section id="skills" className="viewport-section section-alt">
       <div className="w-full py-6 flex flex-col gap-6">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
           <SectionHeader title="Skills and Tools" />
@@ -71,4 +71,3 @@ export default function SkillsSection() {
     </section>
   );
 }
-

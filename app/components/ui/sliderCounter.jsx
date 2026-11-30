@@ -11,7 +11,9 @@ export default function SliderCounter({ current, total, label }) {
         aria-label={`${label} ${current} of ${total}`}
       >
         <b>{format(current)}</b>
-        <span className="slider-counter-divider" aria-hidden="true">/</span>
+        <span className="slider-counter-divider" aria-hidden="true">
+          /
+        </span>
         <span>{format(total)}</span>
       </span>
       <span className="swipe-hint">Drag to explore</span>

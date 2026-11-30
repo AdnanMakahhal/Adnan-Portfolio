@@ -71,7 +71,10 @@ export default function ProjectsSection() {
       start: swiper.isBeginning,
       end: swiper.isEnd,
       index: swiper.activeIndex,
-      visible: Math.max(1, Math.floor(Number(swiper.params.slidesPerView) || 1)),
+      visible: Math.max(
+        1,
+        Math.floor(Number(swiper.params.slidesPerView) || 1),
+      ),
     });
   return (
     <section id="projects" className="viewport-section selected-work">
@@ -81,31 +84,34 @@ export default function ProjectsSection() {
             Built with purpose<span>.</span>
           </h2>
         </div>
-      <div className="project-header-controls">
-        <SliderCounter
-          current={Math.min(position.index + position.visible, projects.length)}
-          total={projects.length}
-          label="Projects"
-        />
-        <div className="slider-arrows">
-          <button
-            type="button"
-            onClick={() => swiperRef.current?.slidePrev()}
-            disabled={position.start}
-            aria-label="Previous projects"
-          >
-            <ArrowLeft size={20} />
-          </button>
-          <button
-            type="button"
-            onClick={() => swiperRef.current?.slideNext()}
-            disabled={position.end}
-            aria-label="Next projects"
-          >
-            <ArrowRight size={20} />
-          </button>
+        <div className="project-header-controls">
+          <SliderCounter
+            current={Math.min(
+              position.index + position.visible,
+              projects.length,
+            )}
+            total={projects.length}
+            label="Projects"
+          />
+          <div className="slider-arrows">
+            <button
+              type="button"
+              onClick={() => swiperRef.current?.slidePrev()}
+              disabled={position.start}
+              aria-label="Previous projects"
+            >
+              <ArrowLeft size={20} />
+            </button>
+            <button
+              type="button"
+              onClick={() => swiperRef.current?.slideNext()}
+              disabled={position.end}
+              aria-label="Next projects"
+            >
+              <ArrowRight size={20} />
+            </button>
+          </div>
         </div>
-      </div>
       </div>
       <Swiper
         modules={[A11y, Keyboard]}
@@ -158,7 +164,11 @@ export default function ProjectsSection() {
                       <span className="stack-icon" key={tag} title={tag}>
                         {tagIcons[tag] ? (
                           <Image
-                            src={tagIcons[tag].startsWith("/") ? tagIcons[tag] : `https://skillicons.dev/icons?i=${tagIcons[tag]}&theme=light`}
+                            src={
+                              tagIcons[tag].startsWith("/")
+                                ? tagIcons[tag]
+                                : `https://skillicons.dev/icons?i=${tagIcons[tag]}&theme=light`
+                            }
                             width={27}
                             height={27}
                             unoptimized
@@ -191,5 +201,3 @@ export default function ProjectsSection() {
     </section>
   );
 }
-
-

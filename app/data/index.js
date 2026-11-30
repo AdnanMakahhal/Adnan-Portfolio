@@ -1,7 +1,16 @@
 export const projects = [
   {
     title: "Casefy",
-    tags: ["React", "Tailwind CSS", "Node.js", "Neon", "Prisma", "Docker", "Playwright", "Stripe"],
+    tags: [
+      "React",
+      "Tailwind CSS",
+      "Node.js",
+      "Neon",
+      "Prisma",
+      "Docker",
+      "Playwright",
+      "Stripe",
+    ],
     github: "",
     demo: "",
     featured: true,
@@ -187,7 +196,11 @@ export const skillCategories = [
     title: "Tools",
     skills: [
       { name: "Docker", icon: "docker" },
-      { name: "Playwright", icon: "playwright", iconSrc: "/icons/playwright.svg" },
+      {
+        name: "Playwright",
+        icon: "playwright",
+        iconSrc: "/icons/playwright.svg",
+      },
       { name: "Stripe", icon: "stripe", iconSrc: "/icons/stripe.svg" },
       { name: "Git", icon: "git" },
       { name: "GitHub", icon: "github" },

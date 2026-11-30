@@ -2433,10 +2433,10 @@ main > section#certificates.viewport-section {
 #certificates .certificate-card h3 { min-height: 0; }
 #certificates .certificate-stack { min-height: 0; margin-bottom: 0; }
 
-/* Restore proportional certificate frames without increasing section height. */
+/* Slightly larger certificate frames with proportional sizing. */
 #certificates.viewport-section .certificate-preview {
-  height: clamp(180px, 27dvh, 280px);
-  width: min(100%, calc(clamp(180px, 27dvh, 280px) * 4 / 3));
+  height: clamp(200px, 32dvh, 330px);
+  width: min(100%, calc(clamp(200px, 32dvh, 330px) * 4 / 3));
   aspect-ratio: 4 / 3;
   margin-inline: auto;
   border-radius: 12px;
