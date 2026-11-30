@@ -16,6 +16,7 @@ import {
 
 import { certificates } from "@/data";
 import SectionHeader from "@/components/ui/sectionHeader";
+import SliderCounter from "@/components/ui/sliderCounter";
 import "swiper/css";
 
 const technologyIcons = {
@@ -45,6 +46,7 @@ export default function CertificatesSection() {
     start: true,
     end: false,
     index: 0,
+    visible: 1,
   });
 
   const sync = (swiper) =>
@@ -52,6 +54,7 @@ export default function CertificatesSection() {
       start: swiper.isBeginning,
       end: swiper.isEnd,
       index: swiper.activeIndex,
+      visible: Math.max(1, Math.floor(Number(swiper.params.slidesPerView) || 1)),
     });
 
   return (
@@ -60,11 +63,11 @@ export default function CertificatesSection() {
         <div className="certificates-heading">
           <SectionHeader title="Certificates" />
           <div className="project-header-controls certificate-header-controls">
-            <span className="project-counter">
-              <b>{String(position.index + 1).padStart(2, "0")}</b> /{" "}
-              {String(certificates.length).padStart(2, "0")}
-              <span className="swipe-hint">Drag to explore</span>
-            </span>
+            <SliderCounter
+              current={Math.min(position.index + position.visible, certificates.length)}
+              total={certificates.length}
+              label="Certificates"
+            />
             <div className="slider-arrows">
               <button
                 type="button"

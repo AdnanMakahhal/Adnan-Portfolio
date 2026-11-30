@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img">
+  <title>XAMPP</title>
+  <rect width="48" height="48" rx="10" fill="#FB7A24"/>
+  <path d="m16 10 16 19m0-19L16 29" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  <text x="24" y="41" fill="#fff" font-family="Arial, sans-serif" font-size="8" font-weight="700" text-anchor="middle">XAMPP</text>
+</svg>

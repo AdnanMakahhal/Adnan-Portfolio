@@ -33,13 +33,13 @@ function MarqueeRow({ skills, reverse = false }) {
             className="flex items-center gap-3 px-5 py-3 bg-card border border-border rounded-xl flex-shrink-0 select-none hover:border-primary/30 hover:shadow-primary/8 transition-colors duration-200"
           >
             <Image
-              src={`https://skillicons.dev/icons?i=${skill.icon}&theme=light`}
+              src={skill.iconSrc || `https://skillicons.dev/icons?i=${skill.icon}&theme=light`}
               alt={skill.name}
               width={36}
               height={36}
               sizes="36px"
               unoptimized
-              className="w-9 h-9 flex-shrink-0"
+              className="w-9 h-9 object-contain flex-shrink-0"
               loading="lazy"
             />
             <span className="text-sm text-foreground font-medium whitespace-nowrap">

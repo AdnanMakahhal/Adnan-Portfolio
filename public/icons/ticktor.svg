@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img">
+  <title>Ticktor</title>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FA841B"/>
+      <stop offset="1" stop-color="#F44D21"/>
+    </linearGradient>
+    <mask id="ticket-perforations">
+      <rect width="400" height="400" fill="#fff"/>
+      <path d="M125 94V154M275 94V154M170 275H231" stroke="#000" stroke-width="7" stroke-dasharray="14 9"/>
+    </mask>
+  </defs>
+  <rect width="400" height="400" rx="83.33" fill="url(#background)"/>
+  <g fill="#201F1D" mask="url(#ticket-perforations)">
+    <path d="M105 85H295Q300 85 302 92Q305 98 315 100V147Q305 150 302 158Q301 162 295 162H239V183C210 168 191 162 159 162H105Q99 162 97 156Q94 150 85 147V100Q95 97 98 90Q99 85 105 85Z"/>
+    <path d="M161 183C198 192 224 216 239 252V295Q239 301 232 304Q227 307 225 315H176Q173 305 166 302Q161 301 161 295Z"/>
+  </g>
+</svg>

@@ -1,7 +1,16 @@
 export const projects = [
   {
+    title: "Casefy",
+    tags: ["React", "Tailwind CSS", "Node.js", "Neon", "Prisma", "Docker", "Playwright", "Stripe"],
+    github: "",
+    demo: "",
+    featured: true,
+    image: "/Projects/Casefy.png",
+    cover: "dashboard",
+  },
+  {
     title: "The Wild Oasis",
-    tags: ["React", "Supabase", "Redux"],
+    tags: ["React", "Tailwind CSS", "Supabase", "Redux"],
     github: "",
     demo: "",
     featured: true,
@@ -27,22 +36,49 @@ export const projects = [
     cover: "pizza",
   },
   {
-    title: "Limitless Vibes",
-    tags: [],
-    github: "",
-    demo: "https://limitless.y345.xyz/",
-    featured: true,
-    image: "/Projects/Limitless-Vibes.png",
-    cover: "vibes",
-  },
-  {
     title: "Taj Cinema Booking",
-    tags: [],
+    tags: ["React", "Tailwind CSS", "Supabase"],
     github: "",
     demo: "",
     featured: true,
     image: "/Projects/Taj-Cinema-Booking.png",
     cover: "cinema",
+  },
+  {
+    title: "Al-Najjar International",
+    tags: ["Next.js", "Tailwind CSS"],
+    github: "",
+    demo: "",
+    featured: true,
+    image: "/Projects/Al-Najjar-International.png",
+    cover: "dashboard",
+  },
+  {
+    title: "Events Manager",
+    tags: ["Next.js", "Tailwind CSS"],
+    github: "",
+    demo: "",
+    featured: true,
+    image: "/Projects/Events-Manager.png",
+    cover: "dashboard",
+  },
+  {
+    title: "AI Expense Tracker",
+    tags: ["React", "Tailwind CSS", "Node.js", "Prisma"],
+    github: "",
+    demo: "",
+    featured: true,
+    image: "/Projects/aiexpensetracker.png",
+    cover: "dashboard",
+  },
+  {
+    title: "StaySmart",
+    tags: ["HTML", "CSS", "JavaScript", "PHP", "XAMPP", "SQL"],
+    github: "",
+    demo: "",
+    featured: true,
+    image: "/Projects/StaySmart.png",
+    cover: "dashboard",
   },
 ];
 
@@ -137,6 +173,7 @@ export const skillCategories = [
   {
     title: "Database",
     skills: [
+      { name: "Neon", icon: "neon", iconSrc: "/icons/neon.svg" },
       { name: "MySQL", icon: "mysql" },
       { name: "PostgreSQL", icon: "postgres" },
       { name: "Firebase", icon: "firebase" },
@@ -147,6 +184,9 @@ export const skillCategories = [
   {
     title: "Tools",
     skills: [
+      { name: "Docker", icon: "docker" },
+      { name: "Playwright", icon: "playwright", iconSrc: "/icons/playwright.svg" },
+      { name: "Stripe", icon: "stripe", iconSrc: "/icons/stripe.svg" },
       { name: "Git", icon: "git" },
       { name: "GitHub", icon: "github" },
       { name: "VS Code", icon: "vscode" },
